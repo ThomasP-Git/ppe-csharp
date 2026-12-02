@@ -4,4 +4,12 @@
     new Mage("Elementaliste")
     };
 
-Console.WriteLine
+foreach (Personnage p in perso)
+{
+    Console.WriteLine(p.Attaquer());
+}
+
+foreach (ISoigneur p in perso.OfType<ISoigneur>())
+{
+    Console.WriteLine(p.Soigner());
+}
