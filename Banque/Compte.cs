@@ -22,7 +22,7 @@ public class Compte
     public void Retirer(decimal montant)
     {
         if (montant <= 0)
-        {
+        {   
             throw new ArgumentException("Montant invalide");
         }
         if (montant > Solde)

@@ -10,12 +10,13 @@ Chaque dossier est un petit programme console, codé de zéro pour apprendre une
 | `Classe` | classes, objets, constructeur, LINQ sur des objets (`GroupBy`) |
 | `Jeu` | héritage, classe abstraite, interface, polymorphisme |
 | `Banque` | exceptions (`throw`, `try / catch`, exception personnalisée), `record` |
+| `Generiques` | classe générique `Pile<T>`, encapsulation |
+| `PetitDej` | `async / await`, `Task`, `Task.WhenAll` |
 
 ## Notes de séance (HackMD)
-https://hackmd.io/@ThomasP-Git/H15xAI2k7l
-https://hackmd.io/@ThomasP-Git/B1KX0Inyml
-https://hackmd.io/OndtY6FJSBeMDA78Up3-uw
-
+- https://hackmd.io/@ThomasP-Git/H15xAI2k7l
+- https://hackmd.io/@ThomasP-Git/B1KX0Inyml
+- https://hackmd.io/@ThomasP-Git/BJDleOa17l
 ## Lancer un exercice
 ```bash
 cd TriRecherche
