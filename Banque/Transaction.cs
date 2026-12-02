@@ -1,0 +1,1 @@
+public record Transaction(string Type, decimal Montant, DateTime Date);

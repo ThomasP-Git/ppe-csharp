@@ -8,11 +8,13 @@ Chaque dossier est un petit programme console, codé de zéro pour apprendre une
 | `TriRecherche` | listes, méthodes, boucles, tri à bulles, recherche linéaire et dichotomique |
 | `StatsNotes` | LINQ : trier, filtrer, transformer, moyenne, max, min |
 | `Classe` | classes, objets, constructeur, LINQ sur des objets (`GroupBy`) |
-| `Jeu` | héritage, classe abstraite, interface (en cours) |
+| `Jeu` | héritage, classe abstraite, interface, polymorphisme |
+| `Banque` | exceptions (`throw`, `try / catch`, exception personnalisée), `record` |
 
 ## Notes de séance (HackMD)
 https://hackmd.io/@ThomasP-Git/H15xAI2k7l
 https://hackmd.io/@ThomasP-Git/B1KX0Inyml
+https://hackmd.io/OndtY6FJSBeMDA78Up3-uw
 
 ## Lancer un exercice
 ```bash
