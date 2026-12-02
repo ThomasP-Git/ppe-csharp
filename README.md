@@ -11,8 +11,8 @@ Chaque dossier est un petit programme console, codé de zéro pour apprendre une
 | `Jeu` | héritage, classe abstraite, interface (en cours) |
 
 ## Notes de séance (HackMD)
-- [30/11/2026 — Plan C# / .NET et exercice 1 : tri et recherche](https://hackmd.io/Z6jSOGLfQIeyjxc2iG3hPw)
-- [01/12/2026 — Recherche dichotomique, LINQ, classes et interfaces](https://hackmd.io/Cg7E4kfLT_-NHBRr_bY4Ug)
+https://hackmd.io/@ThomasP-Git/H15xAI2k7l
+https://hackmd.io/@ThomasP-Git/B1KX0Inyml
 
 ## Lancer un exercice
 ```bash
