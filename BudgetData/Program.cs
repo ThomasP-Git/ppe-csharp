@@ -47,6 +47,12 @@ List<Depense> toutes = db.Depenses
 
 foreach (Depense d in toutes)
 {
-    Console.WriteLine($"{d.Notes} : {d.Montant}$ {d.Categorie?.Nom}");
+    Console.WriteLine($"{d.Notes} : {d.Montant} CHF {d.Categorie?.Nom}");
 }
 
+
+List<string> groupe = toutes.GroupBy(d => d.Categorie?.Nom)
+        .Select(g => $"{g.Key} : {g.Sum(d => d.Montant)}")
+        .ToList();
+
+Console.WriteLine(string.Join("\n", groupe));
