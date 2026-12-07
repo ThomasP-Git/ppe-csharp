@@ -1,0 +1,24 @@
+using BudgetApi.Models;
+using Microsoft.AspNetCore.Mvc;
+
+namespace BudgetApi.Controllers;
+
+[ApiController]
+[Route("/api[controller]")]
+
+public class DepensesController : ControllerBase
+{
+    static List<Depense> Depenses = new List<Depense>()
+    {
+        new Depense {Id = 1, Libelle = "course", Montant = 45.5m},
+        new Depense {Id = 2, Libelle = "claude", Montant = 74.0m},
+        new Depense {Id = 3, Libelle = "play", Montant = 12.9m}
+    };
+
+    [HttpGet(Name = "GetDepenses")]
+
+    public IEnumerable<Depense> Get()
+    {
+       return Depenses;
+    }
+}
