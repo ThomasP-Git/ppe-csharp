@@ -4,7 +4,7 @@ using Microsoft.AspNetCore.Mvc;
 namespace BudgetApi.Controllers;
 
 [ApiController]
-[Route("/api[controller]")]
+[Route("/api/[controller]")]
 
 public class DepensesController : ControllerBase
 {
@@ -21,4 +21,19 @@ public class DepensesController : ControllerBase
     {
        return Depenses;
     }
+
+    [HttpGet("{id}")]
+
+    public ActionResult<Depense> GetById(int id)
+    {
+        var depense = Depenses.FirstOrDefault(d => d.Id == id);
+
+        if(depense == null)
+        {
+            return NotFound();
+        }
+        return Ok(depense);
+    }
+
+
 }
