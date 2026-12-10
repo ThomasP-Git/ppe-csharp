@@ -35,5 +35,12 @@ public class DepensesController : ControllerBase
         return Ok(depense);
     }
 
+    [HttpPost]
+
+    public ActionResult Create( nouvelle)
+    {
+        nouvelle.Id = Depenses.Max(d => d.Id) + 1;
+    }
+    
 
 }
