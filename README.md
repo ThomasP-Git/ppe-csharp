@@ -13,12 +13,15 @@ Chaque dossier est un petit programme console, codé de zéro pour apprendre une
 | `Generiques` | classe générique `Pile<T>`, encapsulation |
 | `PetitDej` | `async / await`, `Task`, `Task.WhenAll` |
 | `BudgetData` | base de données SQLite avec Entity Framework Core (entités, relation 1-N, migration, LINQ `Include`) + requêtes SQL (`requetes.sql` : `SELECT`, `WHERE`, `JOIN`, `GROUP BY`) |
+| `MiniDeploy` | appli console .NET Framework 4.8 : `App.config`, dossiers et fichiers (`Directory`, `Path`, `File`) |
+| `MiniDeployNet10` | migration de `MiniDeploy` vers .NET 10 : NuGet, `appsettings.json`, `ProcessStartInfo` |
 
 ## Notes de séance (HackMD)
 - https://hackmd.io/@ThomasP-Git/H15xAI2k7l
 - https://hackmd.io/@ThomasP-Git/B1KX0Inyml
 - https://hackmd.io/@ThomasP-Git/BJDleOa17l
 - https://hackmd.io/EVOT0pmBSLuRiArVTWemVw
+- https://hackmd.io/YLrXLu0uSmqOQQPL3EpD1w (15/12, migration .NET)
 ## Lancer un exercice
 ```bash
 cd TriRecherche
