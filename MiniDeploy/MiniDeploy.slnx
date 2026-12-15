@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../MiniDeployNet10/MiniDeployNet10.csproj" />
+  <Project Path="MiniDeploy/MiniDeploy.csproj" />
+</Solution>
