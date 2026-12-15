@@ -19,6 +19,7 @@ Chaque dossier est un petit programme console, codé de zéro pour apprendre une
 - https://hackmd.io/@ThomasP-Git/B1KX0Inyml
 - https://hackmd.io/@ThomasP-Git/BJDleOa17l
 - https://hackmd.io/EVOT0pmBSLuRiArVTWemVw
+- https://hackmd.io/@ThomasP-Git/ByUwO3ClQl
 ## Lancer un exercice
 ```bash
 cd TriRecherche
