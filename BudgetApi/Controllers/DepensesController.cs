@@ -37,10 +37,36 @@ public class DepensesController : ControllerBase
 
     [HttpPost]
 
-    public ActionResult Create( nouvelle)
+    public ActionResult<Depense> Create(Depense nouvelle)
     {
         nouvelle.Id = Depenses.Max(d => d.Id) + 1;
+        Depenses.Add(nouvelle);
+        return CreatedAtAction(nameof(GetById), new { id = nouvelle.Id }, nouvelle);
     }
     
 
+    [HttpDelete("{supprimé}")]
+    public ActionResult<Depense> Delete(int supprimé)
+    {
+        var id = Depenses.FirstOrDefault(d => d.Id == supprimé);
+        if (id == null) return NotFound();
+        else
+        {
+            Depenses.Remove(id);
+        }
+        return NoContent();
+    }
+
+    [HttpPut("{id}")]
+    public ActionResult<Depense> Update(int id, Depense modifie)
+    {
+        var update = Depenses.FirstOrDefault(d => d.Id == id);
+        if (update == null) return NotFound();
+        else
+        {
+            update.Libelle = modifie.Libelle;
+            update.Montant = modifie.Montant;
+        }
+        return NoContent();
+    }
 }

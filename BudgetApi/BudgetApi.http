@@ -1,11 +1,19 @@
-@BudgetApi_HostAddress = http://localhost:5150
+@url = http://localhost:5150
 
-GET {{BudgetApi_HostAddress}}/openapi/v1.json
-Accept: application/json
+GET {{url}}/api/depenses
+
+###
+
+POST {{url}}/api/depenses
+Content-Type: application/json
+
+{ "libelle": "Resto", "montant": 25 }
 
 ###
 
-GET {{BudgetApi_HostAddress}}/weatherforecast/
-Accept: application/json
+DELETE {{url}}/api/depenses/2
 
 ###
+
+PUT /api/depenses/1
+{ "libelle": "Courses Migord", "montant": 50 }
