@@ -18,13 +18,13 @@ Chaque dossier est un petit programme console, codé de zéro pour apprendre une
 | `BudgetApi` | API ASP.NET Core : CRUD, EF Core + SQLite, injection de dépendances, DTO et validation |
 
 ## Notes de séance (HackMD)
-- https://hackmd.io/@ThomasP-Git/H15xAI2k7l
-- https://hackmd.io/@ThomasP-Git/B1KX0Inyml
-- https://hackmd.io/@ThomasP-Git/BJDleOa17l
-- https://hackmd.io/@ThomasP-Git/rJDKIbex7e
+- https://hackmd.io/@ThomasP-Git/H15xAI2k7l (30/11, listes et tri à bulles)
+- https://hackmd.io/@ThomasP-Git/B1KX0Inyml (01/12, recherche dichotomique, LINQ, classes et interfaces)
+- https://hackmd.io/@ThomasP-Git/BJDleOa17l (02/12, polymorphisme, exceptions, génériques et async)
+- https://hackmd.io/@ThomasP-Git/rJDKIbex7e (03-04/12, SQL et Entity Framework Core)
 - https://hackmd.io/@ThomasP-Git/ByUwO3ClQl (15/12, migration .NET)
 - https://hackmd.io/@ThomasP-Git/B11kkAJbml (16/12, documentation d'une action de Task)
-- https://hackmd.io/@ThomasP-Git/HyX8knfZml
+- https://hackmd.io/@ThomasP-Git/HyX8knfZml (17-18/12, API ASP.NET Core BudgetApi)
 
 
 ## Lancer un exercice
