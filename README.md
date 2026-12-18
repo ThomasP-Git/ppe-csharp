@@ -16,6 +16,7 @@ Chaque dossier est un petit programme console, codé de zéro pour apprendre une
 | `MiniDeploy` | appli console .NET Framework 4.8 : `App.config`, dossiers et fichiers (`Directory`, `Path`, `File`) |
 | `MiniDeployNet10` | migration de `MiniDeploy` vers .NET 10 : NuGet, `appsettings.json`, `ProcessStartInfo` |
 | `BudgetApi` | API ASP.NET Core : CRUD, EF Core + SQLite, injection de dépendances, DTO et validation |
+| `BudgetApi.Tests` | tests automatiques xUnit : validation, contrôleur, base SQLite en mémoire |
 
 ## Notes de séance (HackMD)
 - https://hackmd.io/@ThomasP-Git/H15xAI2k7l (30/11, listes et tri à bulles)
