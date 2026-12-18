@@ -38,9 +38,9 @@ public class DepensesController : ControllerBase
 
     [HttpPost]
 
-    public ActionResult<Depense> Create(Depense nouvelle)
+    public ActionResult<Depense> Create(DepenseInput input)
     {
-        nouvelle.Id = 0;
+        var nouvelle = new Depense { Libelle = input.Libelle, Montant = input.Montant};
         _db.Depenses.Add(nouvelle);
         _db.SaveChanges();
         return CreatedAtAction(nameof(GetById), new { id = nouvelle.Id }, nouvelle);
@@ -61,7 +61,7 @@ public class DepensesController : ControllerBase
     }
 
     [HttpPut("{id}")]
-    public ActionResult<Depense> Update(int id, Depense modifie)
+    public ActionResult<Depense> Update(int id, DepenseInput modifie)
     {
         var update = _db.Depenses.FirstOrDefault(d => d.Id == id);
         if (update == null) return NotFound();

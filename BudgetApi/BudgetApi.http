@@ -7,8 +7,7 @@ GET {{url}}/api/depenses
 POST {{url}}/api/depenses
 Content-Type: application/json
 
-{ "libelle": "Resto", "montant": 25 }
-
+{ "libelle": "Resto", "montant": -50 }
 ###
 
 DELETE {{url}}/api/depenses/2
