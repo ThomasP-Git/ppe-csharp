@@ -24,7 +24,7 @@ Chaque dossier est un petit programme console, codé de zéro pour apprendre une
 - https://hackmd.io/@ThomasP-Git/rJDKIbex7e
 - https://hackmd.io/@ThomasP-Git/ByUwO3ClQl (15/12, migration .NET)
 - https://hackmd.io/@ThomasP-Git/B11kkAJbml (16/12, documentation d'une action de Task)
-- https://hackmd.io/zVwNwnJ6TNy-7vjNWzSc7w (17-18/12, API BudgetApi)
+- https://hackmd.io/@ThomasP-Git/HyX8knfZml
 
 
 ## Lancer un exercice
