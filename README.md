@@ -15,6 +15,7 @@ Chaque dossier est un petit programme console, codé de zéro pour apprendre une
 | `BudgetData` | base de données SQLite avec Entity Framework Core (entités, relation 1-N, migration, LINQ `Include`) + requêtes SQL (`requetes.sql` : `SELECT`, `WHERE`, `JOIN`, `GROUP BY`) |
 | `MiniDeploy` | appli console .NET Framework 4.8 : `App.config`, dossiers et fichiers (`Directory`, `Path`, `File`) |
 | `MiniDeployNet10` | migration de `MiniDeploy` vers .NET 10 : NuGet, `appsettings.json`, `ProcessStartInfo` |
+| `BudgetApi` | API ASP.NET Core : CRUD, EF Core + SQLite, injection de dépendances, DTO et validation |
 
 ## Notes de séance (HackMD)
 - https://hackmd.io/@ThomasP-Git/H15xAI2k7l
@@ -23,6 +24,7 @@ Chaque dossier est un petit programme console, codé de zéro pour apprendre une
 - https://hackmd.io/@ThomasP-Git/rJDKIbex7e
 - https://hackmd.io/@ThomasP-Git/ByUwO3ClQl (15/12, migration .NET)
 - https://hackmd.io/@ThomasP-Git/B11kkAJbml (16/12, documentation d'une action de Task)
+- https://hackmd.io/zVwNwnJ6TNy-7vjNWzSc7w (17-18/12, API BudgetApi)
 
 
 ## Lancer un exercice
