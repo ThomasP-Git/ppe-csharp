@@ -1,3 +1,4 @@
+using BudgetApi.Data;
 using BudgetApi.Models;
 using Microsoft.AspNetCore.Mvc;
 
@@ -8,25 +9,25 @@ namespace BudgetApi.Controllers;
 
 public class DepensesController : ControllerBase
 {
-    static List<Depense> Depenses = new List<Depense>()
+    private readonly BudgetContext _db;
+
+    public DepensesController(BudgetContext db)
     {
-        new Depense {Id = 1, Libelle = "course", Montant = 45.5m},
-        new Depense {Id = 2, Libelle = "claude", Montant = 74.0m},
-        new Depense {Id = 3, Libelle = "play", Montant = 12.9m}
-    };
+        _db = db;
+    }
 
     [HttpGet(Name = "GetDepenses")]
 
     public IEnumerable<Depense> Get()
     {
-       return Depenses;
+       return _db.Depenses;
     }
 
     [HttpGet("{id}")]
 
     public ActionResult<Depense> GetById(int id)
     {
-        var depense = Depenses.FirstOrDefault(d => d.Id == id);
+        var depense = _db.Depenses.FirstOrDefault(d => d.Id == id);
 
         if(depense == null)
         {
@@ -39,8 +40,9 @@ public class DepensesController : ControllerBase
 
     public ActionResult<Depense> Create(Depense nouvelle)
     {
-        nouvelle.Id = Depenses.Max(d => d.Id) + 1;
-        Depenses.Add(nouvelle);
+        nouvelle.Id = 0;
+        _db.Depenses.Add(nouvelle);
+        _db.SaveChanges();
         return CreatedAtAction(nameof(GetById), new { id = nouvelle.Id }, nouvelle);
     }
     
@@ -48,11 +50,12 @@ public class DepensesController : ControllerBase
     [HttpDelete("{supprimé}")]
     public ActionResult<Depense> Delete(int supprimé)
     {
-        var id = Depenses.FirstOrDefault(d => d.Id == supprimé);
+        var id = _db.Depenses.FirstOrDefault(d => d.Id == supprimé);
         if (id == null) return NotFound();
         else
         {
-            Depenses.Remove(id);
+            _db.Depenses.Remove(id);
+            _db.SaveChanges();
         }
         return NoContent();
     }
@@ -60,12 +63,13 @@ public class DepensesController : ControllerBase
     [HttpPut("{id}")]
     public ActionResult<Depense> Update(int id, Depense modifie)
     {
-        var update = Depenses.FirstOrDefault(d => d.Id == id);
+        var update = _db.Depenses.FirstOrDefault(d => d.Id == id);
         if (update == null) return NotFound();
         else
         {
             update.Libelle = modifie.Libelle;
             update.Montant = modifie.Montant;
+            _db.SaveChanges();
         }
         return NoContent();
     }

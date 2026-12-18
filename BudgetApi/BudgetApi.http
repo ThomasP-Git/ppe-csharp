@@ -15,5 +15,7 @@ DELETE {{url}}/api/depenses/2
 
 ###
 
-PUT /api/depenses/1
+PUT {{url}}/api/depenses/1
+Content-Type: application/json
+
 { "libelle": "Courses Migord", "montant": 50 }
